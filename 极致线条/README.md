@@ -7,7 +7,7 @@
 [![License](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 ![Use](https://img.shields.io/badge/使用-非商业-orange)
 
-<img src="../效果图/IMG_20261106_184051.jpg" width="640" alt="实拍效果">
+<img src="https://raw.githubusercontent.com/YINGBH/ying-usb-design/main/%E6%95%88%E6%9E%9C%E5%9B%BE/preview-02.jpg" width="640" alt="实拍效果">
 
 </div>
 

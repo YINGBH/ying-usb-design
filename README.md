@@ -9,7 +9,7 @@
 ![Theme](https://img.shields.io/badge/Theme-简单条块%20%2F%20极致线条-1f6feb)
 ![Use](https://img.shields.io/badge/使用-非商业-orange)
 
-<img src="效果图/IMG_20261106_184028.jpg" width="760" alt="实拍效果">
+<img src="https://raw.githubusercontent.com/YINGBH/ying-usb-design/main/%E6%95%88%E6%9E%9C%E5%9B%BE/preview-01.jpg" width="760" alt="实拍效果">
 
 </div>
 
@@ -30,14 +30,14 @@
 
 | 实拍 · 正面 | 实拍 · 细节 |
 |:---:|:---:|
-| ![](效果图/IMG_20261106_184028.jpg) | ![](效果图/IMG_20261106_184051.jpg) |
+| <img src="https://raw.githubusercontent.com/YINGBH/ying-usb-design/main/%E6%95%88%E6%9E%9C%E5%9B%BE/preview-01.jpg" width="360"> | <img src="https://raw.githubusercontent.com/YINGBH/ying-usb-design/main/%E6%95%88%E6%9E%9C%E5%9B%BE/preview-02.jpg" width="360"> |
 
 **实拍视频（1080p 压缩静音版）**
 
-- [▶ VID_20261106_184014_1080p.mp4](效果视频/VID_20261106_184014_1080p.mp4)
-- [▶ VID_20261106_183920_1080p.mp4](效果视频/VID_20261106_183920_1080p.mp4)
+- [▶ VID_20261106_184014_1080p.mp4](https://raw.githubusercontent.com/YINGBH/ying-usb-design/main/%E6%95%88%E6%9E%9C%E8%A7%86%E9%A2%91/VID_20261106_184014_1080p.mp4)
+- [▶ VID_20261106_183920_1080p.mp4](https://raw.githubusercontent.com/YINGBH/ying-usb-design/main/%E6%95%88%E6%9E%9C%E8%A7%86%E9%A2%91/VID_20261106_183920_1080p.mp4)
 
-> 原始 4K 视频各 >100MB，未入库；本仓库为 1080p 压缩静音版。
+> 高清原图见 [`效果图/`](https://github.com/YINGBH/ying-usb-design/tree/main/效果图)，原始 4K 视频各 >100MB，未入库；本仓库为 1080p 压缩静音版。
 
 ## 📦 项目内容
 
@@ -78,7 +78,7 @@
 ying-usb-design/
 ├─ 简单条块/      # 主题一：成品 BMP + 元数据 TIFF/PNG + 许可说明
 ├─ 极致线条/      # 主题二：成品 BMP + 元数据 TIFF/PNG + 许可说明
-├─ 效果图/        # 实物实拍照片
+├─ 效果图/        # 实物实拍照片（含 preview-01/02 小图）
 ├─ 效果视频/      # 实拍视频（1080p 压缩静音版）
 ├─ LICENSE
 ├─ NOTICE.txt
