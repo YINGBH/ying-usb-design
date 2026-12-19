@@ -1,24 +1,27 @@
-# U 盘外观设计 —— 极致线条
+<div align="center">
 
-- 作者 / 版权人：**YING**（3165832882@QQ.com）
-- 许可：Creative Commons **CC BY-NC-ND 4.0**（署名 · 非商用 · 禁止演绎），仅覆盖作者的原创设计部分。
-- 角色声明：本作品为「洛天依 / Luo Tianyi」**同人创作**（已通过 Vsinger 同人创作登记），须遵守 Vsinger 官网《同人创作规约》（cos 服单品实物 **≤ 100 份**、cos 主题规避【三分妄想】授权款）；角色著作权与商标权归 上海禾念信息科技有限公司 / Vsinger，**作者不向第三方授予角色权利，第三方使用须自行与禾念协商授权**（详见 NOTICE.txt）。
+# 极致线条 · 洛天依主题 U 盘
 
-## 一句话
-作者的**原创设计部分**可在署名、非商业、不修改前提下原样分享；
-但含洛天依角色的图像，**第三方使用须自行向禾念 / Vsinger 取得授权**，作者本人仅做个人同人制作。
+**线条驱动 · 细腻雕刻 vs 像素故障**
 
-## 效果展示（实拍）
-![实拍效果图 1](../效果图/IMG_20261106_184028.jpg)
+[![License](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+![Use](https://img.shields.io/badge/使用-非商业-orange)
 
-![实拍效果图 2](../效果图/IMG_20261106_184051.jpg)
+<img src="../效果图/IMG_20261106_184051.jpg" width="640" alt="实拍效果">
 
-更多见仓库根目录 `效果图/`。
+</div>
 
-## 本目录文件
-- `U盘设计 拷贝.bmp`、`U盘设计正面 拷贝.bmp` —— 最终制作设计文件（含 NTFS 元数据流 `CopyrightNotice`）
-- `*_带元数据.tif` / `*_带元数据.png` —— 带标准 IPTC/XMP 元数据的副本（可到处传播、文件属性可见）
-- `LICENSE` / `NOTICE.txt` / `版权与许可说明.txt`
+## 内容
 
-## 分发提醒
-分发图片时，请把 `LICENSE`、`NOTICE.txt`、`版权与许可说明.txt` 一起带上。
+| 文件 | 说明 |
+|---|---|
+| `U盘设计 拷贝.bmp`、`U盘设计正面 拷贝.bmp` | 成品设计（1200 DPI，含 `CopyrightNotice` 元数据流） |
+| `*_带元数据.tif / .png` | 带 XMP / IPTC 元数据的副本（文件属性可见 / 可传播） |
+| `LICENSE`、`NOTICE.txt`、`版权与许可说明.txt` | 授权与使用说明 |
+
+## 授权
+
+- 原创设计 © 2026 **YING** · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)（署名 · 非商业 · 禁止演绎）
+- 洛天依：Vsinger 同人创作（已登记），须遵守《Vsinger 同人创作规约》；角色权利归上海禾念 / Vsinger，**作者不向第三方授予角色权利**。
+
+[← 返回仓库首页](../README.md)
