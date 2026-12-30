@@ -5,6 +5,7 @@
 **简单条块 · 极致线条** ｜ 原创设计 · Vsinger 同人创作（已登记）
 
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+![PSD](https://img.shields.io/badge/PSD-CC%20BY--NC%204.0-blue)
 ![Type](https://img.shields.io/badge/Type-U盘外观设计-2ea44f)
 ![Theme](https://img.shields.io/badge/Theme-简单条块%20%2F%20极致线条-1f6feb)
 ![Use](https://img.shields.io/badge/使用-非商业-orange)
@@ -14,7 +15,8 @@
 </div>
 
 > 面向个人的 **洛天依同人创作** U 盘外观设计（已通过 Vsinger 同人创作登记）。
-> 原创设计部分以 **CC BY-NC-ND 4.0** 授权；洛天依角色权利归上海禾念 / Vsinger，**不向第三方授予角色权利**。
+> **成品图**以 **CC BY-NC-ND 4.0** 授权；**PSD 源文件**以 **CC BY-NC 4.0**（可个人非商业修改）授权。
+> 洛天依角色权利归上海禾念 / Vsinger，**不向第三方授予角色权利**。
 
 ---
 
@@ -42,28 +44,28 @@
 
 ## 📦 项目内容
 
-| 主题 | 风格 | 成品设计 | 元数据副本 |
-|---|---|---|---|
-| **简单条块** | 极简块面 · 黑白高对比 · 播放器界面感 | `UP`、`新U盘设计` | `*_带元数据.tif / .png` |
-| **极致线条** | 线条驱动 · 细腻雕刻 vs 像素故障 | `U盘设计`、`U盘设计正面` | `*_带元数据.tif / .png` |
+| 主题 | 风格 | 成品设计 | 元数据副本 | PSD 源文件 |
+|---|---|---|---|---|
+| **简单条块** | 极简块面 · 黑白高对比 · 播放器界面感 | `UP`、`新U盘设计` | `*_带元数据.tif / .png` | `UP.psd`、`新U盘设计.psd` |
+| **极致线条** | 线条驱动 · 细腻雕刻 vs 像素故障 | `U盘设计`、`U盘设计正面` | `*_带元数据.tif / .png` | `U盘设计.psd` |
 
-每个主题目录包含：**BMP 成品**（1200 DPI，含 ADS 元数据流）、**TIFF/PNG**（带 XMP/IPTC 元数据）、`LICENSE`、`NOTICE.txt`、`版权与许可说明.txt`。
+每个主题目录包含：**BMP 成品**（1200 DPI，含 ADS 元数据流）、**TIFF/PNG**（带 XMP/IPTC 元数据）、**PSD 原始源文件**、`LICENSE`、`NOTICE.txt`、`版权与许可说明.txt`、`PSD源文件许可.txt`。
 
 ## ⚖️ 授权与使用
 
-| 项目 | 说明 |
+| 项目 | 授权 |
 |---|---|
-| 原创设计 | © 2026 **YING** · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
+| 原创设计（成品图 BMP/TIFF/PNG） | © 2026 **YING** · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)（署名·非商业·**禁止修改**） |
+| **PSD 源文件（.psd）** | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)（署名·非商业·**可修改/演绎**，个人非商业；不含字体） |
 | 署名 | ✅ 须注明作者与来源 |
 | 商业使用 | ❌ 禁止（仅限非商业用途） |
-| 修改 / 演绎 | ❌ 禁止（仅可原样传播） |
 | 洛天依角色 | 著作权 / 商标权归 **上海禾念信息科技有限公司（Vsinger）**；作者仅做个人同人制作，**不向第三方授予角色权利** |
 
-> **使用口径**：**个人复刻 / 个人非商业自用，无需邮件沟通**，直接可用（须署名·非商业·不修改）；**第三方商业使用须事先与作者及禾念 / Vsinger 另行沟通并取得授权**。
+> **使用口径**：**个人复刻 / 个人非商业自用，无需邮件沟通**，直接可用（须署名·非商业）；**第三方商业使用须事先与作者及禾念 / Vsinger 另行沟通并取得授权**。
 
 ## 🚫 侵权警示
 
-> 未经权利人许可的**商业使用、修改 / 改编、去除署名、假冒官方、超范围使用含洛天依角色图像**等行为均构成侵权，**侵权必究**。完整条款见 **[侵权警示声明](侵权警示声明.md)**。
+> 未经权利人许可的**商业使用、去除署名、假冒官方、超范围使用含洛天依角色图像**等行为均构成侵权，**侵权必究**。完整条款见 **[侵权警示声明](侵权警示声明.md)**。
 
 ## 📜《Vsinger 同人创作规约》要点
 
@@ -83,8 +85,8 @@
 
 ```
 ying-usb-design/
-├─ 简单条块/        # 主题一：成品 BMP + 元数据 TIFF/PNG + 许可说明
-├─ 极致线条/        # 主题二：成品 BMP + 元数据 TIFF/PNG + 许可说明
+├─ 简单条块/        # 成品 BMP + PSD 源文件 + 元数据 TIFF/PNG + 许可说明
+├─ 极致线条/        # 成品 BMP + PSD 源文件 + 元数据 TIFF/PNG + 许可说明
 ├─ 效果图/          # 实物实拍照片（含 preview-01/02 小图）
 ├─ 效果视频/        # 实拍视频（1080p 压缩静音版）
 ├─ LICENSE
@@ -105,4 +107,4 @@ ying-usb-design/
 
 ---
 
-<div align="center"><sub>© 2026 YING · CC BY-NC-ND 4.0 · 洛天依同人创作 · 已通过 Vsinger 同人创作登记</sub></div>
+<div align="center"><sub>© 2026 YING · 成品图 CC BY-NC-ND 4.0 / PSD 源文件 CC BY-NC 4.0 · 洛天依同人创作 · 已通过 Vsinger 同人创作登记</sub></div>
